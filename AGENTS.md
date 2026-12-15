@@ -14,17 +14,13 @@
 | `index.html` | 首页：scroll-craft 滚动站（星系首屏 + 产品章节 + 辅料 + 视频），首页即门面 |
 | `library.html` | 全部作品：品牌墙（2025 三家 + 2026 新品），点进品牌页 |
 | `brand.html` | 品牌页，按 `?b=key` 渲染该品牌的品类筛选、整套主图与辅料 |
-| `index-v1.html` | 旧版预览页（临时，待删） |
 | `product.html` | 2026 产品页，按 `?p=key` 渲染该品类的整套主图/视频/买家秀/辅料 |
 | `videos.html` `accessories.html` `ugc.html` | 三个专项页 |
-| `rooms/` | 旧四厅页面，已被上面替代（待删） |
 | `builds/` | 深度案例（当前 `kingrest-showcase/`，scroll-craft 独立站） |
-| `prototypes/` `assets/vendor/` `assets/covers/` `assets/orbit-card/` `assets/covers-clean/` `assets/brand-logos/` | v3 方向稿、自托管动效库、列表封面 700px、首屏卡 640px、无文案封面、品牌 LOGO |
-| `review/gogreen.html` `review/brand.html?b=...` `assets/data/*-selection.*` | 品牌选图工作台（GOGREEN 专用版 + HITIME/KINGREST 通用版），导出 JSON 后应用 |
-| `assets/` | 站点产物：`main/` `video/` `ugc/` `acc/` `orbit/` `og/` + `data/works.js`（brands / sets2025 / products / acc）+ 共用 `gallery.css/js` + `scrollcraft.css/js`（引擎，勿按项目改） |
+| `assets/` | 站点产物：`main/` `video/` `ugc/` `acc/` `orbit/` `covers/` `covers-selected/` `opt/` `process/` `brand-logos/` `og/` `vendor/` + `data/works.js` + 共用 `gallery.css/js` + `scrollcraft.css/js` |
+| `scripts/check-site.py` | 静态体检（本地引用/锚点/query/works.js 资源） |
 | `scripts/build-gallery.py` | 源素材 → 上站产物，幂等可重跑；⚠️ 旧目录路径，待重写 |
 | `scripts/manifest.py` | 读 `assets/data/works.js` 生成 `作品清单.md` |
-| `素材/` | 收料口（当前空；原片仍在本机 Downloads，见下） |
 | `作品清单.md` | 作品台账，脚本生成，勿手改 |
 | `FINGERPRINTS.md` | scroll-craft build 登记表 |
 
@@ -35,7 +31,7 @@
 ## 常用命令
 
 - 本地预览：`node ~/.zcode/skills/scroll-craft/scripts/serve.mjs --root . --port 4500`
-- v3 副本预览：同上，端口换 `4501`（当前副本服务已跑在 4501）
+- 静态自检：`python scripts/check-site.py`（Mac 用 `python3`）
 - 重新生成作品清单：`python3 scripts/manifest.py`（读 `assets/data/works.js`）
 - 重新生成素材与数据：`python3 scripts/build-gallery.py`（⚠️ 旧目录路径，待按年度结构重写）
 - 发布：`git commit + push` → GitHub Pages 自动部署（约 1 分钟生效）
@@ -61,12 +57,12 @@
 3. 本地起服务预览（命令见「常用命令」），看四个厅的排布
 4. 桑老哥点头后 `git commit + push`，Pages 自动发布（约 1 分钟生效）
 
-## 母版规则（2026-11-02 定，2026-11-06 更新）
+## 母版规则（2026-12-15 更新：定档低频 / Mac 主改）
 
-- `main` 分支 + `v3-master` tag = 当前母版，不再直接改
-- 母版历史：`v2-master`（2026-11-06，品牌优先）；`v1-master`（2026-11-02，产品优先）。**当前无在途副本**（11-08 首页打磨 worktree 已于 11-24 合并清理）
+- **定位与分工**：本仓已进入阶段性静默，且 3.2G 源素材仅存 Mac 本机，**定档为低频 / Mac 主改**（有新增作品时在 Mac 处理并推送，Windows 端仅按需拉取）。
+- `main` 分支 + `v4.2-master` tag（2026-11-16 发布）= 当前母版，不再直接改
+- 母版历史：`v3-master`（11-08）← `v2-master`（11-06，品牌优先）← `v1-master`（11-02，产品优先）。**当前无在途副本**
 - 后续改版：新建 `wip/日期-主题` 分支或独立 worktree 副本，改完合回 `main` 再发布
-- 新增素材先补源目录，再跑脚本；母版只做紧急修复，日常实验都在副本
 
 ## 铁律
 

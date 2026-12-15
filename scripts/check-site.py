@@ -9,7 +9,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 os.chdir(ROOT)
 
 pages = ["index.html", "library.html", "brand.html", "product.html", "videos.html",
-         "accessories.html", "ugc.html"] + glob.glob("review/*.html") + glob.glob("prototypes/*/index.html")
+         "accessories.html", "ugc.html"]
 
 missing = []
 anchors = []
