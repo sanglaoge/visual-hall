@@ -17,7 +17,7 @@
 | `product.html` | 2026 产品页，按 `?p=key` 渲染该品类的整套主图/视频/买家秀/辅料 |
 | `videos.html` `accessories.html` `ugc.html` | 三个专项页 |
 | `builds/` | 深度案例（当前 `kingrest-showcase/`，scroll-craft 独立站） |
-| `assets/` | 站点产物：`main/` `video/` `ugc/` `acc/` `orbit/` `covers/` `covers-selected/` `opt/` `process/` `brand-logos/` `og/` `vendor/` + `data/works.js` + 共用 `gallery.css/js` + `scrollcraft.css/js` |
+| `assets/` | 站点产物：`main/` `video/` `ugc/` `acc/` `acc-trim/` `orbit/` `orbit-card/` `covers/` `covers-selected/` `covers-clean/` `opt/` `process/` `brand-logos/` `og/` `vendor/` + `data/works.js` + 共用 `gallery.css/js` + `scrollcraft.css/js` |
 | `scripts/check-site.py` | 静态体检（本地引用/锚点/query/works.js 资源） |
 | `scripts/build-gallery.py` | 源素材 → 上站产物，幂等可重跑；⚠️ 旧目录路径，待重写 |
 | `scripts/manifest.py` | 读 `assets/data/works.js` 生成 `作品清单.md` |

@@ -1,7 +1,6 @@
 # artcraft 首屏（Hero）逆向规格 — 2026-10-16 实测+源码挖掘
 
-来源：IAB 实开逐屏采样 + `_next/static/chunks/223tafwc4nxdm.js`（galaxy 源码，含全部可调参数默认值）。
-本地留档：/tmp/acbundle/galaxy.js（美化版）。以下数值均为官网默认值。
+来源：IAB 实开逐屏采样 + `_next/static/chunks/223tafwc4nxdm.js`（galaxy 源码，含全部可调参数默认值）。以下数值均为官网默认值。
 
 ## 1. 导航（已复刻 2026-10-16）
 

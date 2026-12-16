@@ -1,6 +1,9 @@
 #!/usr/bin/env python3
 """把「网页素材」源目录转成站点可用素材，并生成 assets/data/works.js + 作品清单.md。
 
+⚠️ 注意（2026-11-06 改目录结构后当前已停用）：源目录已改成「年度/品牌/品类」，
+本脚本内旧路径与 `assets/craft/` 尚待重写，下次大规模上新前先重写再运行。
+
 用法：
     python3 scripts/build-gallery.py              全部重跑（已转过的会跳过）
     python3 scripts/build-gallery.py --skip-video 只处理图
